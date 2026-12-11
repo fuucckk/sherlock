@@ -9,14 +9,13 @@ Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-Dribbble
 GaiaOnline
 GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
 Linktree
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
@@ -45,5 +44,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
 xHamster
