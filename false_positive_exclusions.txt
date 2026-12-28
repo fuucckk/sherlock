@@ -3,16 +3,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerOne
 Hashnode
-Houzz
 Hubski
 Instapaper
 Kongregate
@@ -20,7 +19,6 @@ Linktree
 Memrise
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -35,7 +33,6 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
