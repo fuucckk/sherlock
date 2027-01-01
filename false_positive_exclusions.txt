@@ -19,7 +19,6 @@ Instapaper
 Kongregate
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -36,8 +35,8 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
+authorSTREAM
 dailykos
 fixya
 hunting
@@ -47,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
